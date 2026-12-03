@@ -8,8 +8,8 @@ Mestre em Ciência e Tecnologia da Computação e bacharel em Engenharia de Biop
 ## 📂 Projetos em Destaque
 
 - **[Visual-AM](https://visual-am.streamlit.app/):** ferramenta web no-code para exploração de fluxos de Machine Learning, desenvolvida com Python e Streamlit. Software registrado no INPI (código-fonte privado).
-- **[Machine Learning e Ciência de Dados](https://github.com/da-silva-d-w/ML_and_DS_Projects):** projetos de análise exploratória, preparação de dados, engenharia de atributos, modelagem preditiva e avaliação de modelos.
 - **[Business Intelligence e Power BI](https://github.com/da-silva-d-w/Projetos-de-Business-Intelligence-Power-BI):** dashboards interativos, modelagem dimensional, indicadores de desempenho (KPIs) e análises de negócio.
+- - **[Machine Learning e Ciência de Dados](https://github.com/da-silva-d-w/ML_and_DS_Projects):** projetos de análise exploratória, preparação de dados, engenharia de atributos, modelagem preditiva e avaliação de modelos.
 - **[LifeSci Query](https://lifesci-query.streamlit.app/):** aplicação de pesquisa científica com PubMed, recuperação semântica, RAG, embeddings e LLMs.
 - **[BrewInspector](https://github.com/da-silva-d-w/BrewInspector):** análise de dados de receitas de cerveja, ETL, SQL, API REST com FastAPI e dashboard interativo.
 - **[Manutenção Preditiva e Engenharia de Dados Siderúrgicos](https://github.com/da-silva-d-w/Manutencao-Preditiva-e-Engenharia-de-Dados-Siderurgicos):** análise de dados industriais com SQL e dashboards em Power BI.
